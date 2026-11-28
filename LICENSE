@@ -315,9 +315,9 @@ modified object code on the User Product (for example, the work has
 been installed in ROM).
 
   The requirement to provide Installation Information does not include a
-requirement to provide support service, warranty, or updates for a work
-that has been modified or installed by the recipient, or for the User
-Product in which it has been modified or installed.  Access to a
+requirement to continue to provide support service, warranty, or updates
+for a work that has been modified or installed by the recipient, or for
+the User Product in which it has been modified or installed.  Access to a
 network may be denied when the modification itself materially and
 adversely affects the operation of the network or violates the rules and
 protocols for communication across the network.
@@ -566,18 +566,18 @@ will be similar in spirit to the present version, but may differ in detail to
 address new problems or concerns.
 
   Each version is given a distinguishing version number.  If the
-Program specifies that a certain numbered version of the GNU Affero
-General Public License "or any later version" applies to it, you have
-the option of following the terms and conditions either of that
-numbered version or of any later version published by the Free
-Software Foundation.  If the Program does not specify a version number
-of the GNU Affero General Public License, you may choose any version
-ever published by the Free Software Foundation.
+Program specifies that a certain numbered version of the GNU Affero General
+Public License "or any later version" applies to it, you have the
+option of following the terms and conditions either of that numbered
+version or of any later version published by the Free Software
+Foundation.  If the Program does not specify a version number of the
+GNU Affero General Public License, you may choose any version ever published
+by the Free Software Foundation.
 
   If the Program specifies that a proxy can decide which future
-versions of the GNU Affero General Public License can be used, that
-proxy's public statement of acceptance of a version permanently
-authorizes you to choose that version for the Program.
+versions of the GNU Affero General Public License can be used, that proxy's
+public statement of acceptance of a version permanently authorizes you
+to choose that version for the Program.
 
   Later license versions may give you additional or different
 permissions.  However, no additional obligations are imposed on any
@@ -651,36 +651,11 @@ Also add information on how to contact you by electronic and paper mail.
 network, you should also make sure that it provides a way for users to
 get its source.  For example, if your program is a web application, its
 interface could display a "Source" link that leads users to an archive
-of the code.  There are many ways you could offer the source code, but
-for a mod it is generally best to use the method outlined in section 6d.
+of the code.  There are many ways you could offer source, and different
+solutions will be better for different programs; see section 13 for the
+specific requirements.
 
-               MINECRAFT LINKING EXCEPTION TO THE AGPL-3.0
-
-As a special exception, the copyright holders of this project give you
-permission to link or combine this project with the proprietary code of
-Minecraft (including but not limited to the "Minecraft" game client and
-server software) and with the NeoForge modding API, without the terms
-and conditions of the GNU Affero General Public License version 3
-("AGPLv3") applying to those proprietary components.
-
-This exception applies only to the act of linking or combining, and
-does not grant any license or rights to the proprietary Minecraft
-software or the NeoForge API themselves.
-
-You may copy and distribute the resulting combined work following the
-terms of the AGPLv3 for this project, provided that you comply with all
-other applicable terms and conditions of this License.
-
-Note that people who make modified versions of this project are not
-obligated to grant this special exception for their modified versions;
-it is their choice whether to do so.  The AGPLv3 gives permission to
-release a modified version without this exception; this exception also
-makes it possible to release a modified version which carries forward
-this exception.
-
-This exception is an additional permission under section 7 of the
-AGPLv3.
-
-This project is licensed under the GNU Affero General Public License
-version 3 (AGPL-3.0), with the following additional permission
-granted under Section 7 of the AGPL-3.0:
+  You should also get your employer (if you work as a programmer) or school,
+if any, to sign a "copyright disclaimer" for the program, if necessary.
+For more information on this, and how to apply and follow the GNU AGPL, see
+<https://www.gnu.org/licenses/>.
